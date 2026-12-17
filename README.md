@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Macro MCP is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://macromcp.com/?ref=apisio
+Macro MCP provides an economic data API and MCP server designed for AI agents, offering access to inflation, employment, interest rates, yield curves, release dates, country statistics, exchange rates back to 1948, and prediction market odds. The service includes a free tier with 1,000 credits per month and supports integration with popular AI tools such as Claude, ChatGPT, and VS Code. It aims to simplify data retrieval for developers building AI-driven applications, delivering reliable, up-to-date economic indicators through a straightforward REST interface.
+
+**Areas:** Company · Economic Data · AI Tools · MCP Server · REST API
+
+## Macro MCP on APIs.io
+
+Everything profiled for Macro MCP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/macromcp-com/](https://apis.io/providers/macromcp-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Macro MCP Economic Data API](https://apis.io/apis/macromcp-com/macro-mcp-economic-data-api/) — Provides economic series such as consumer prices, unemployment, yield curves, release dates, country statistics, exchange rates and prediction market odds.
+- [Macro MCP Api API](https://apis.io/apis/macromcp-com/macro-mcp-api-api/) — Economic series such as consumer prices, unemployment and the Treasury yield curve, US release dates, country statistics, exchange rates back to 1948 and…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Macromcp Com Context](https://apis.io/jsonld/macromcp-com/macromcp-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Macro MCP API Rules](https://apis.io/rules/macromcp-com/macromcp-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Macro MCP Authentication](https://apis.io/security/macromcp-com/macromcp-com-authentication/)
+- [Macro MCP Domain Security](https://apis.io/security/macromcp-com/macromcp-com-domain-security/)
+- [Macro MCP Vulnerability Disclosure](https://apis.io/security/macromcp-com/macromcp-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Macro MCP Plans Pricing](https://apis.io/plans/macromcp-com/macromcp-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://macromcp.com/)
+- [Documentation](https://macromcp.com/docs)
+- [Getting started](https://macromcp.com/connect)
+- [API reference](https://macromcp.com/openapi.json)
+- [Pricing](https://macromcp.com/pricing)
+- [Blog](https://macromcp.com/blog)
+- [Terms of service](https://macromcp.com/terms)
+- [Privacy policy](https://macromcp.com/privacy)
+- [Status](https://macromcp.com/status)
+
+## API Evangelist rating
+
+**Kin Score 52.6** — developing · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 36.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 59.1 |
+
+**Agent readiness 39.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/macromcp-com/](https://apis.io/providers/macromcp-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Macro MCP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/macromcp-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
